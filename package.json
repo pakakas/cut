@@ -1,0 +1,10 @@
+{
+  "name": "@pakakas/cut",
+  "version": "1.0.0",
+  "description": "Remove sections from each line of files",
+  "main": "cut.ts",
+  "bin": {
+    "cut": "cut.ts"
+  },
+  "license": "ISC"
+}
